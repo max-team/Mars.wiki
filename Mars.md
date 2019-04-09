@@ -6,21 +6,21 @@
 
 Mars 是一套由 Vue 驱动的多端开发框架，其语法规范完全遵循 Vue，支持一套代码同时运行到百度小程序、微信小程序以及 H5 Web 端。
 
-Mars 框架诞生于搜索垂类产品对于小程序和 H5 Web 端相同的产品业务需求的场景下。从框架设计研发之初，就定位于解决小程序以及 H5 Web 端的复用和同构开发能力。Mars 来源于真实的业务场景和痛点，现在已经初步实现目标并将其开源，希望能解决大家的一些类似需求和问题，也希望倾听大家的反馈。
+Mars 诞生于搜索垂类产品对于小程序和 H5 Web 端相同的产品业务需求的场景下。从框架设计研发之初，就定位于解决小程序以及 H5 Web 端的复用和同构开发能力。Mars 来源于真实的业务场景和痛点，现在已经初步实现目标并将其开源，希望能解决大家的一些类似需求和问题，也希望倾听大家的反馈。
 
 ### 2、又一个轮子？
 
-随着小程序生态的崛起，市面上各种小程序开发框架层出不穷，其中不乏基于 Vue 驱动的框架（如 mpvue、megalo 等），那么 Mars 框架有何差异化呢？
+随着小程序生态的崛起，市面上各种小程序开发框架层出不穷，其中不乏基于 Vue 驱动的框架（如 mpvue、megalo 等），那么 Mars 有何差异化呢？
 
 a、Mars 支持了完整的原生自定义组件能力，相对于基于小程序模板能力的实现能支持更多的特性。
 
-b、Mars 框架开发规范明确，其开发模式遵循 Vue 规范，基础组件、API 规范遵循小程序规范。降低开发者学习成本的同时为多端适配提供了完整的规范支持。
+b、Mars 开发规范明确，其开发模式遵循 Vue 规范，基础组件、API 规范遵循小程序规范。降低开发者学习成本的同时为多端适配提供了完整的规范支持。
 
-c、Mars 框架提供了完整的 H5 Web 端适配解决方案，框架在基础组件及 API 上针对 H5 提供了极大程度的适配(包括 App 框架、路由、页面转场、生命周期、页面方法及配置等)实现和打平，开发者只需在少数由于平台差异无法适配的组件和 API 上进行较低成本的适配，即可完美运行在 H5 端（效果参见下方案例）。
+c、Mars 提供了完整的 H5 Web 端适配解决方案，在框架、基础组件及 API 上针对 H5 提供了极大程度的适配(包括 App 框架、路由、页面转场、生命周期、页面方法及配置等)实现和打平，开发者只需在少数由于平台差异无法适配的组件和 API 上进行较低成本的适配，即可完美运行在 H5 端（效果参见下方案例）。
 
-d、性能优化。Mars 框架基于 Vue 的响应式系统实现了数据变更检测，只有变化了的 data 和 computed 才会从 Vue 同步到小程序。
+d、性能优化。Mars 基于 Vue 的响应式系统实现了数据变更检测，只有变化了的 data 和 computed 才会从 Vue 同步到小程序。
 
-Mars 框架虽然是又一个小程序开发框架，但是对 H5 适配提供了强大的支持，主要是为了解决小程序 H5 端适配而诞生。Mars 非常适用于对小程序端和 H5 Web 端有同构开发需求的开发场景。
+Mars 虽然是又一个小程序开发框架，但是对 H5 适配提供了强大的支持，主要是为了解决小程序 H5 端适配而诞生。Mars 非常适用于对小程序端和 H5 Web 端有同构开发需求的开发场景。
 
 ### 3、为什么选择 Vue 技术栈？
 
@@ -32,7 +32,7 @@ c、Vue 运行时提供了强大的数据驱动能力，Vue 的单文件组件�
 
 ### 4、真的能完美适配 H5 吗？
 
-Mars 框架针对 H5 进行了最大程度的适配和体验优化，可以看一个百度家装【装馨家】小程序和同构 H5 版本的线上案例。达到案例中的体验只需在少数由于平台差异无法适配的组件和 API 上进行较低成本的适配，更多适配细节请查看文档【H5适配】部分。
+Mars 针对 H5 进行了最大程度的适配和体验优化，可以看一个百度家装【装馨家】小程序和同构 H5 版本的线上案例。达到案例中的体验只需在少数由于平台差异无法适配的组件和 API 上进行较低成本的适配，更多适配细节请查看文档【H5适配】部分。
 
 | 案例 | 百度智能小程序 | H5 |  | 
 |---|---|---|---|
@@ -58,7 +58,6 @@ Mars 框架的设计思路是将跨多端的应用拆分为逻辑层和视图层
 
 - 语法规范完全遵循 Vue
 - Vue 特性在小程序端高度支持
-- *Vuex 支持
 
 ####  H5 端完美体验
 - 小程序特性在 H5 端高度还原
@@ -69,54 +68,44 @@ Mars 框架的设计思路是将跨多端的应用拆分为逻辑层和视图层
 - CLI支持
 - 自定义构建配置
 
-### 生命周期及方法
+### H5 适配能力
+Mars 在框架、基础组件及 API 上针对 H5 提供了极大程度的适配，从而支持 H5 端低成本适配和良好的体验，在 H5 端支持的特性对比如下：
 
-Mars 框架支持了完整的 Vue 生命周期和小程序生命周期。建议开发者使用 Vue 生命周期。
+#### App
+配置
 
-#### 页面 Page
-| 生命周期 | 小程序 | H5 | | 
+| 配置属性 | Mars | Taro | | 
 |---|---|---|---|
-| beforeCreate | 支持 | 支持 |  | 
-| created | 支持(onLoad时调用) | 支持 |  | 
-| beforeMount | 支持(onReady前调用) | 支持 |  | 
-| mounted | 支持(onReady时调用) | 支持 |  | 
-| beforeUpdate | 支持(setData前调用) | 支持 |  | 
-| updated | 支持(视图更新后调用) | 支持 |  | 
-| beforeDestroy | 支持(onUnload时调用) | 支持 |  | 
-| destroyed | 支持(onUnload时调用) | 支持 |  | 
-| onShow | 支持 | 支持(映射为 activated) |  | 
-| onHide | 支持 | 支持(映射为 deactivated) |  | 
-| onLoad | 支持 | 支持(映射为 created) |  | 
-| onReady | 支持 | 支持(映射为 mounted) |  |
-| onUnload | 支持 | 支持(映射为 destroyed) |  |  
+| pages | 支持 | 支持 |  | 
+| window | 支持 | 支持 |  | 
 
+#### 页面
 
-| 页面方法 | 小程序 | H5 | | 
+配置
+
+| 配置属性 | Mars | Taro | | 
 |---|---|---|---|
-| onPullDownRefresh | 支持 | 支持 |  | 
-| onReachBottom | 支持 | 支持 |  | 
-| onPageScroll | 支持 | 支持 |  | 
-| onTabItemTap | 支持 | 支持 |  | 
-| onForceReLaunch | 支持 | 暂不支持 |  | 
-| onShareAppMessage | 支持 | 暂不支持 |  | 
+| navigationBarBackgroundColor | 支持 | 支持 | |
+| navigationBarTextStyle | 支持 | 支持 | |
+| navigationBarTitleText | 支持 | 支持 | |
+| navigationStyle | 支持 | ✘ | |
+| backgroundColor | 支持 | ✘ | |
+| backgroundTextStyle | 支持 | ✘ | |
+| enablePullDownRefresh | 支持 | ✘ | |
+| onReachBottomDistance | 支持 | ✘ | |
+| disableScroll | 支持 | ✘ | |
 
-#### 组件 Component
-| 生命周期 | 小程序 | H5 | | 
+
+页面事件方法
+
+| 页面方法 | Mars | Taro | | 
 |---|---|---|---|
-| beforeCreate | 支持 | 支持 |  | 
-| created | 支持 | 支持 |  | 
-| beforeMount | 支持(ready前调用) | 支持 |  | 
-| mounted | 支持(ready时调用) | 支持 |  | 
-| beforeUpdate | 支持(setData前调用) | 支持 |  | 
-| updated | 支持(视图更新后调用) | 支持 |  | 
-| beforeDestroy | 支持(detached时调用) | 支持 |  | 
-| destroyed | 支持(detached时调用) | 支持 |  | 
-| pageLifetimes.onShow | 支持 | 支持(映射为 activated) |  |
-| pageLifetimes.onHide | 支持 | 支持(映射为 deactivated) |  |
-| lifetimes.created | 支持 | 支持(映射为 created) |  | 
-| lifetimes.attached | 支持 | 支持(映射为 beforeMount) |  | 
-| lifetimes.ready | 支持 | 支持(映射为 mounted) |  | 
-| lifetimes.detached | 支持 | 支持(映射为 destroyed) |  |
+| onPullDownRefresh | ✔️ | ✘ |  | 
+| onReachBottom | ✔️ | ✘ |  | 
+| onPageScroll | ✔️ | ✘ |  | 
+| onTabItemTap | ✔️ | ✘ |  | 
+| onForceReLaunch | ✘ | ✘ |  | 
+| onShareAppMessage | ✘ | ✘ |  | 
 
 
 ### 基础组件和 API
