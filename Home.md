@@ -72,14 +72,6 @@ Mars 框架的设计思路是将跨多端的应用拆分为逻辑层和视图层
 ### H5 适配能力
 Mars 在框架、基础组件及 API 上针对 H5 提供了极大程度的适配，从而支持 H5 端低成本适配和良好的体验。在 H5 端支持的配置和事件方法对比如下：
 
-#### App
-配置
-
-| 配置属性 | Mars | Taro | | 
-|---|---|---|---|
-| pages | ✔️ | ✔️ |  | 
-| window | ✔️ | ✔️ |  | 
-
 #### 页面
 
 配置
@@ -89,12 +81,12 @@ Mars 在框架、基础组件及 API 上针对 H5 提供了极大程度的适配
 | navigationBarBackgroundColor | ✔️ | ✔️ | |
 | navigationBarTextStyle | ✔️ | ✔️ | |
 | navigationBarTitleText | ✔️ | ✔️ | |
-| navigationStyle | ✔️ | ✘ | |
+| navigationStyle | ✘ | ✘ | |
 | backgroundColor | ✔️ | ✘ | |
 | backgroundTextStyle | ✔️ | ✘ | |
 | enablePullDownRefresh | ✔️ | ✘ | |
 | onReachBottomDistance | ✔️ | ✘ | |
-| disableScroll | ✔️ | ✘ | |
+| disableScroll | ✘ | ✘ | |
 
 
 页面事件方法
