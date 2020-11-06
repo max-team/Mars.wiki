@@ -1,7 +1,8 @@
---- 
-date: 2019-07-04 10:00:01
-author: zhangwentao
----
+>
+> date: 2019-07-04 10:00:01
+>
+> author: zhangwentao
+
 
 本文基于 Mars 开源 0.2.x 版本。
 
@@ -20,9 +21,13 @@ Mars 需要优先实现的目标是支持小程序端和 H5 端，由于小程�
 整个系统主要包括以下几个部分：
 
 1、开发模式（SFC 及编译）
+
 2、视图层模板和驱动能力（视图模板、视图层能力适配）
+
 3、运行时框架（App 框架、核心组件化能力、路由、Tabs、Page钩子等）
+
 4、生命周期和函数钩子
+
 5、内置组件和内置 API
 
 ![图片](https://github.com/max-team/Mars/blob/0.3.x/docs/assets/blog/mars-framework-design/framework.png)
@@ -56,13 +61,19 @@ H5 同构主要是支持小程序同构的运行时框架、生命周期和函�
 Mars 框架对于多端的构建产物有所差异，但是主要的编译流程是类似的，由于考虑到编译到小程序多文件结构，不涉及打包等复杂构建功能，H5 的构建产物是标准的 Vue 项目，会经过 Vue-cli 打包构建，对于 Mars 框架也没有打包的需求，所以选用了轻量级的工具 gulp 来管理构建任务。
 
 主要是以下几部分：
+
 1、SFC 解析（vue-template-compiler）
+
 2、template 编译（vue-template-compiler/vue-template-es2015-compiler）
+
 3、script 编译（babel）
+
 4、style 编译（postcss、less、sass、stylus）
 
 另外还有几个独立的编译模块，包括：
+
 1、资源文件的复制和编译；
+
 2、多端运行时代码（@marsjs/core）的打包编译；
 
 编译流程
